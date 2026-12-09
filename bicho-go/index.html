@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es" data-runtime="cdn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c32">
+  <meta name="description" content="Identifica insectos con una foto y guarda tus descubrimientos en Bicho Go.">
+  <title>Bicho Go · Cuaderno de campo</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <a class="brand" href="#explorar"><img src="./assets/icon.svg" width="36" height="36" alt=""> Bicho<span>Go</span></a>
+      <nav aria-label="Secciones">
+        <a href="#explorar">Explorar</a><a href="#pendientes">Pendientes</a><a href="#coleccion">Colección</a><a href="#guia">Guía</a>
+      </nav>
+    </header>
+    <main>
+      <section id="explorar" class="view">
+        <div class="explore-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Cuaderno de campo · Kiwiman Digital Labs</p>
+            <h1>Acércate a lo pequeño.</h1>
+            <p class="intro">Haz una foto o elige una de tu galería para descubrir qué insecto tienes delante.</p>
+            <div class="actions">
+              <button id="take" class="primary">Hacer una foto</button>
+              <button id="pick" class="secondary">Elegir de la galería</button>
+              <input id="camera" type="file" accept="image/*" capture="environment" hidden>
+              <input id="gallery" type="file" accept="image/*" hidden>
+            </div>
+            <p class="quiet">El análisis se hace en tu dispositivo.</p>
+          </div>
+          <figure class="hero-image">
+            <img src="./assets/emperador.jpg" alt="Libélula de cuerpo azul posada sobre una rama">
+            <figcaption><span>Emperador azul</span><em>Anax imperator</em><a href="https://commons.wikimedia.org/wiki/File:Anax_imperator_qtl2.jpg" target="_blank" rel="noopener">Quartl · CC BY 3.0</a></figcaption>
+          </figure>
+        </div>
+        <section id="review" class="review" hidden aria-labelledby="review-title">
+          <div class="photo-panel">
+            <h2 id="review-title">Tu fotografía</h2>
+            <canvas id="preview" aria-label="Vista previa y zona de análisis"></canvas>
+            <label for="zoom">Tamaño del recorte</label>
+            <input id="zoom" type="range" min="40" max="100" value="70" step="5">
+            <p class="quiet">Toca la foto para centrar el recorte.</p>
+            <button id="rerun" class="secondary">Analizar el recorte</button>
+          </div>
+          <div class="result" aria-live="polite">
+            <p class="eyebrow">Identificación</p>
+            <div id="result"></div>
+            <div class="actions">
+              <button id="speak" class="secondary" hidden>Escuchar</button>
+              <button id="save" class="primary" hidden>Guardar en mi colección</button>
+            </div>
+            <label class="voice"><input type="checkbox" id="voice" checked> Narrar al identificar</label>
+            <p id="feedback" role="status"></p>
+          </div>
+        </section>
+      </section>
+      <section id="pendientes" class="view page" hidden><h1>Pendientes</h1><p>Vuelve a las fotos que todavía quieres revisar.</p><div id="pending-list" class="cards"></div></section>
+      <section id="coleccion" class="view page" hidden><h1>Mi colección</h1><p>Tus descubrimientos guardados en este dispositivo.</p><div id="collection-list" class="cards"></div></section>
+      <section id="guia" class="view page" hidden><h1>Guía de insectos</h1><p>Busca por nombre común o científico.</p><input id="search" type="search" placeholder="Ej. chinche, emperador o Anax" aria-label="Buscar insectos"><p id="guide-count" role="status"></p><div id="guide-list" class="cards"></div><button id="more" class="secondary" hidden>Ver más</button></section>
+    </main>
+    <footer><span>Una app de <a href="https://kiwiman.net/" target="_blank" rel="noopener">Kiwiman Digital Labs</a></span><span>Observa sin tocar ni molestar a los animales.</span></footer>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
+
