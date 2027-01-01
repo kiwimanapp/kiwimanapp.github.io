@@ -1,5 +1,5 @@
 {
-  "ultima_consulta_utc": "2026-12-31T15:16:39+00:00",
+  "ultima_consulta_utc": "2027-01-01T15:48:48+00:00",
   "estado_consulta": "correcta",
   "nota": "Son coincidencias preliminares. No se consideran convocatorias abiertas ni se cuentan plazas hasta verificar bases, localidad y plazo en la fuente oficial.",
   "fuentes_consultadas": [
@@ -13,16 +13,6 @@
       "titulo": "Resolución de 16 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Programador.",
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27453",
       "texto_indice": "BOE-A-2026-27453 2026/20113 Resolución de 16 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Programador. https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-A-2026-27453.pdf https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27453 https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27453",
-      "localidades_detectadas": [],
-      "estado": "pendiente_verificar_plazo",
-      "plazas": null,
-      "fecha_fin_solicitud": null
-    },
-    {
-      "fuente": "BOE",
-      "titulo": "Resolución de 16 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Programador.",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27386",
-      "texto_indice": "BOE-A-2026-27386 2026/20112 Resolución de 16 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Programador. https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27386.pdf https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27386 https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27386",
       "localidades_detectadas": [],
       "estado": "pendiente_verificar_plazo",
       "plazas": null,
